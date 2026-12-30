@@ -1,6 +1,6 @@
 <p>
   <a href="https://github.com/lucasespsanto">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=lucasespsanto&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F80135081%3Fu%3D27b24a59871aa1850e23b2b0c8cf679f2202286a%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=lucasespsanto&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F80135081%3Fu%3D27b24a59871aa1850e23b2b0c8cf679f2202286a%26v%3D4&amp;mode=light" alt="lucasespsanto — Architectural Blueprint CAD" width="100%"></picture>
+    
   </a>
 </p>
 
